@@ -50,7 +50,6 @@
 | 🟩 | Cisco Cybersecurity Essentials | 2021 |
 | 🟦 | Cisco Introduction to Cybersecurity | 2019 |
 | 🟩 | ISO/IEC 27001:2015 internal audit (НЦЭС) | 2019 |
-| 🟦 | Merion Networks — Asterisk IP-PBX | — |
 
 ### 🟦 projects `ls ~/repos`
 
