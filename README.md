@@ -54,10 +54,14 @@
 
 ### 🟦 projects `ls ~/repos`
 
-| repo | description |
-|---|---|
-| [**SafeGuard-AntiFish-Defense**](https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense) | Anti-phishing defense · [sfgad.lovable.app](https://sfgad.lovable.app) |
-| [**Dir_Hide**](https://github.com/XuanCarlas/Dir_Hide) | Python tool for hiding directories |
+| repo | lang | для чего |
+|---|---|---|
+| [**SafeGuard-AntiFish-Defense**](https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense) | ![](https://img.shields.io/badge/-Android-3DDC84?style=flat-square) | Android-приложение для защиты от фишинга, интернет-мошенничества и цифровых угроз · [sfgad.lovable.app](https://sfgad.lovable.app) |
+| [**winguard-vuln-scanner**](https://github.com/XuanCarlas/winguard-vuln-scanner) | ![](https://img.shields.io/badge/-PowerShell-2979ff?style=flat-square) | Сканер уязвимостей и мисконфигураций Windows и Windows Server: проверка на критичные CVE, YARA-сканирование, HTML/CSV/JSON-отчёт с рекомендациями |
+| [**windows-security-audit-tool**](https://github.com/XuanCarlas/windows-security-audit-tool) | ![](https://img.shields.io/badge/-PowerShell-2979ff?style=flat-square) | Аудит безопасности Windows: проверка защищённости рабочих станций и серверов, оценка соответствия стандартам ИБ |
+| [**AegisScan**](https://github.com/XuanCarlas/AegisScan) | ![](https://img.shields.io/badge/-Python-00c853?style=flat-square) | Многопоточный сканер веб-уязвимостей и ошибок конфигурации веб-серверов |
+| [**FuzzBlitz**](https://github.com/XuanCarlas/FuzzBlitz) | ![](https://img.shields.io/badge/-Python-00c853?style=flat-square) | Быстрый многопоточный фаззер веб-приложений: поиск скрытых путей, endpoints и уязвимостей |
+| [**Dir_Hide**](https://github.com/XuanCarlas/Dir_Hide) | ![](https://img.shields.io/badge/-Python-00c853?style=flat-square) | Поиск скрытых директорий и файлов на веб-сервере по словарю (многопоточно, с фильтром расширений) |
 
 ### 🟩 stats `git shortlog -sn`
 
